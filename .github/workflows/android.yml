@@ -1,3 +1,4 @@
+
 name: Build HTC Flip Clock APK
 
 on:
@@ -28,7 +29,7 @@ jobs:
 
       - name: Extract Android source ZIP
         run: |
-          unzip -q HTC_Flip_Clock_Project_v1.2_Complete.zip -d source
+          unzip -q HTC_Flip_Clock_Project_v1.2.1_Java17_Fix.zip -d source
           test -f source/HTCFlipClock/app/build.gradle.kts
 
       - name: Build debug APK
